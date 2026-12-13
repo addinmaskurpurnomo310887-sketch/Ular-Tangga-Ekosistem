@@ -1,0 +1,8 @@
+{
+  "name": "Remix Ular Tangga Petualangan Ekosistem",
+  "description": "Game edukasi interaktif IPAS Rantai Makanan \u0026 Jaring-Jaring Makanan Kelas 5 SD dengan 60 kotak petualangan ekosistem sawah, hutan, laut, dan kolam.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
